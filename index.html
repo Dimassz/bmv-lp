@@ -1,468 +1,167 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <link rel="icon" type="image/x-icon" href="/images/favicon.ico" />
+    <link rel="canonical" href="https://binamitravisitama.com/" />
+    
+    <!-- SEO Meta Tags -->
+    <title>Pendampingan Sertifikasi Halal, HACCP & SLHS SPPG | PT Bina Mitra Visitama</title>
+    <meta name="description" content="Layanan konsultasi & pendampingan sertifikasi Halal BPJPH, HACCP, dan SLHS (Sertifikat Laik Higiene Sanitasi) untuk Satuan Pelayanan Pemenuhan Gizi (SPPG), Dapur MBG, dan katering nasional." />
+    <meta name="keywords" content="sertifikasi halal sppg, pendampingan halal sppg, sertifikasi haccp sppg, sertifikasi slhs sppg, sertifikat laik higiene sanitasi, dapur mbg halal, satuan pelayanan pemenuhan gizi, pt bina mitra visitama, konsultan halal, konsultan haccp" />
+    <meta name="author" content="PT Bina Mitra Visitama" />
+    <meta name="robots" content="index, follow" />
 
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-    <title>PT Bina Mitra Visitama - Website Under Construction</title>
-    <meta name="description"
-        content="Website PT Bina Mitra Visitama sedang dalam proses pengerjaan. Hubungi kami melalui WhatsApp atau Email untuk info lebih lanjut.">
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://binamitravisitama.com/" />
+    <meta property="og:locale" content="id_ID" />
+    <meta property="og:site_name" content="PT Bina Mitra Visitama" />
+    <meta property="og:title" content="Pendampingan Sertifikasi Halal, HACCP & SLHS SPPG | PT Bina Mitra Visitama" />
+    <meta property="og:description" content="Layanan konsultasi & pendampingan sertifikasi Halal BPJPH, HACCP, dan SLHS (Sertifikat Laik Higiene Sanitasi) untuk Satuan Pelayanan Pemenuhan Gizi (SPPG), Dapur MBG, dan katering nasional." />
+    <meta property="og:image" content="https://binamitravisitama.com/images/photo-model-hero.avif" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Pendampingan Sertifikasi Halal HACCP SLHS oleh PT Bina Mitra Visitama" />
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:url" content="https://binamitravisitama.com/" />
+    <meta name="twitter:title" content="Pendampingan Sertifikasi Halal, HACCP & SLHS SPPG | PT Bina Mitra Visitama" />
+    <meta name="twitter:description" content="Layanan konsultasi & pendampingan sertifikasi Halal BPJPH, HACCP, dan SLHS (Sertifikat Laik Higiene Sanitasi) untuk Satuan Pelayanan Pemenuhan Gizi (SPPG), Dapur MBG, dan katering nasional." />
+    <meta name="twitter:image" content="https://binamitravisitama.com/images/photo-model-hero.avif" />
+
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@400;500;600;700;800&display=swap"
-        rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Urbanist:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" />
 
-    <style>
-        :root {
-            --primary-gold: #C5A028;
-            --primary-gold-hover: #AA7C11;
-            --gold-light: #F9F6ED;
-            --gold-gradient: linear-gradient(135deg, #D4AF37 0%, #AA7C11 100%);
-            --text-dark: #1E1E24;
-            --text-light: #64748B;
-            --bg-white: #FFFFFF;
-            --transition-smooth: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
-        }
-
-        * {
-            box-sizing: border-box;
-            margin: 0;
-            padding: 0;
-        }
-
-        html,
-        body {
-            width: 100%;
-            min-height: 100%;
-            min-height: -webkit-fill-available;
-            overflow-x: hidden;
-        }
-
-        body {
-            font-family: 'Inter', sans-serif;
-            background-color: var(--bg-white);
-            color: var(--text-dark);
-            display: flex;
-            flex-direction: column;
-            justify-content: space-between;
-            align-items: center;
-            position: relative;
-        }
-
-        /* Desktop/larger screens layout: Lock to 1 screen, no scroll */
-        @media (min-width: 768px) and (min-height: 650px) {
-            html,
-            body {
-                height: 100vh;
-                overflow: hidden;
+    <!-- Schema Markup / JSON-LD -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "Organization",
+            "@id": "https://binamitravisitama.com/#organization",
+            "name": "PT Bina Mitra Visitama",
+            "url": "https://binamitravisitama.com/",
+            "logo": {
+              "@type": "ImageObject",
+              "url": "https://binamitravisitama.com/images/logo-bina-mitra-visitama.avif"
+            },
+            "contactPoint": {
+              "@type": "ContactPoint",
+              "telephone": "+6287748534671",
+              "contactType": "customer service",
+              "email": "binamitravisitama@gmail.com",
+              "availableLanguage": ["Indonesian", "English"]
+            },
+            "address": {
+              "@type": "PostalAddress",
+              "streetAddress": "Jl. Cempaka 1 No 18, Rengas, Ciputat Timur",
+              "addressLocality": "Tangerang Selatan",
+              "addressRegion": "Banten",
+              "postalCode": "15412",
+              "addressCountry": "ID"
             }
-        }
-
-        /* Decorative Elements */
-        .decor-blob-1 {
-            position: absolute;
-            top: -200px;
-            right: -200px;
-            width: 500px;
-            height: 500px;
-            background: radial-gradient(circle, rgba(212, 175, 55, 0.08) 0%, rgba(255, 255, 255, 0) 70%);
-            border-radius: 50%;
-            z-index: 1;
-            pointer-events: none;
-            animation: pulse-blob 8s infinite alternate;
-        }
-
-        .decor-blob-2 {
-            position: absolute;
-            bottom: -150px;
-            left: -150px;
-            width: 450px;
-            height: 450px;
-            background: radial-gradient(circle, rgba(212, 175, 55, 0.06) 0%, rgba(255, 255, 255, 0) 70%);
-            border-radius: 50%;
-            z-index: 1;
-            pointer-events: none;
-            animation: pulse-blob 10s infinite alternate-reverse;
-        }
-
-        .decor-ring {
-            position: absolute;
-            width: 300px;
-            height: 300px;
-            border: 1px solid rgba(212, 175, 55, 0.15);
-            border-radius: 50%;
-            z-index: 1;
-            pointer-events: none;
-            top: 20%;
-            left: 10%;
-            animation: rotate-ring 25s linear infinite;
-        }
-
-        .decor-ring-inner {
-            position: absolute;
-            width: 280px;
-            height: 280px;
-            border: 1px dashed rgba(212, 175, 55, 0.08);
-            border-radius: 50%;
-            top: 9px;
-            left: 9px;
-        }
-
-        @keyframes pulse-blob {
-            0% {
-                transform: scale(1) translate(0, 0);
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://binamitravisitama.com/#website",
+            "url": "https://binamitravisitama.com/",
+            "name": "PT Bina Mitra Visitama",
+            "description": "Layanan Pendampingan Sertifikasi Halal BPJPH, HACCP & SLHS untuk SPPG Nasional",
+            "inLanguage": "id-ID",
+            "publisher": {
+              "@id": "https://binamitravisitama.com/#organization"
             }
-
-            100% {
-                transform: scale(1.15) translate(30px, 30px);
+          },
+          {
+            "@type": "ProfessionalService",
+            "@id": "https://binamitravisitama.com/#service",
+            "name": "PT Bina Mitra Visitama",
+            "description": "Konsultan pendampingan sertifikasi Halal BPJPH, HACCP, dan SLHS (Sertifikat Laik Higiene Sanitasi) untuk Satuan Pelayanan Pemenuhan Gizi (SPPG), Dapur MBG, dan industri pangan nasional.",
+            "image": "https://binamitravisitama.com/images/sppg_kitchen_compliance.png",
+            "logo": "https://binamitravisitama.com/images/logo-bina-mitra-visitama.avif",
+            "url": "https://binamitravisitama.com/",
+            "telephone": "+6287748534671",
+            "email": "binamitravisitama@gmail.com",
+            "priceRange": "$$",
+            "areaServed": {
+              "@type": "Country",
+              "name": "Indonesia"
+            },
+            "serviceType": ["Sertifikasi Halal BPJPH", "Sertifikasi HACCP", "Sertifikat Laik Higiene Sanitasi (SLHS)", "Registrasi BPOM", "Pelatihan GMP & Higiene"],
+            "address": {
+              "@type": "PostalAddress",
+              "streetAddress": "Jl. Cempaka 1 No 18, Rengas, Ciputat Timur",
+              "addressLocality": "Tangerang Selatan",
+              "addressRegion": "Banten",
+              "postalCode": "15412",
+              "addressCountry": "ID"
+            },
+            "openingHoursSpecification": {
+              "@type": "OpeningHoursSpecification",
+              "dayOfWeek": [
+                "Monday",
+                "Tuesday",
+                "Wednesday",
+                "Thursday",
+                "Friday"
+              ],
+              "opens": "09:00",
+              "closes": "17:00"
             }
-        }
-
-        @keyframes rotate-ring {
-            from {
-                transform: rotate(0deg);
-            }
-
-            to {
-                transform: rotate(360deg);
-            }
-        }
-
-        /* Main Container */
-        main {
-            width: 100%;
-            max-width: 800px;
-            padding: 20px 24px;
-            text-align: center;
-            z-index: 10;
-            margin: auto 0;
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            justify-content: center;
-            flex: 1;
-        }
-
-        /* Logo and Brand */
-        .brand {
-            margin-bottom: 24px;
-            opacity: 0;
-            transform: translateY(20px);
-            animation: fade-in-up 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
-        }
-
-        .logo {
-            max-width: 220px;
-            height: auto;
-            object-fit: contain;
-            filter: drop-shadow(0 4px 12px rgba(0, 0, 0, 0.03));
-            transition: var(--transition-smooth);
-        }
-
-        .logo:hover {
-            transform: scale(1.03);
-        }
-
-        /* Construction Card / Info Box */
-        .status-card {
-            background: rgba(255, 255, 255, 0.8);
-            border: 1px solid rgba(212, 175, 55, 0.2);
-            border-radius: 24px;
-            padding: 32px 40px;
-            backdrop-filter: blur(10px);
-            box-shadow: 0 10px 40px -10px rgba(170, 124, 17, 0.05),
-                0 1px 1px 0 rgba(170, 124, 17, 0.02);
-            opacity: 0;
-            transform: translateY(30px);
-            animation: fade-in-up 0.8s cubic-bezier(0.16, 1, 0.3, 1) 0.2s forwards;
-            width: 100%;
-        }
-
-        .badge {
-            display: inline-flex;
-            align-items: center;
-            gap: 8px;
-            background-color: var(--gold-light);
-            color: var(--primary-gold-hover);
-            padding: 8px 16px;
-            border-radius: 100px;
-            font-size: 0.85rem;
-            font-weight: 600;
-            letter-spacing: 0.05em;
-            text-transform: uppercase;
-            margin-bottom: 24px;
-            border: 1px solid rgba(212, 175, 55, 0.15);
-        }
-
-        .badge-pulse {
-            width: 8px;
-            height: 8px;
-            background-color: var(--primary-gold);
-            border-radius: 50%;
-            display: inline-block;
-            box-shadow: 0 0 0 0 rgba(212, 175, 55, 0.7);
-            animation: pulse-ring 1.5s infinite;
-        }
-
-        @keyframes pulse-ring {
-            0% {
-                transform: scale(0.95);
-                box-shadow: 0 0 0 0 rgba(212, 175, 55, 0.7);
-            }
-
-            70% {
-                transform: scale(1);
-                box-shadow: 0 0 0 8px rgba(212, 175, 55, 0);
-            }
-
-            100% {
-                transform: scale(0.95);
-                box-shadow: 0 0 0 0 rgba(212, 175, 55, 0);
-            }
-        }
-
-        h1 {
-            font-family: 'Outfit', sans-serif;
-            font-size: 2.5rem;
-            font-weight: 700;
-            line-height: 1.25;
-            margin-bottom: 16px;
-            color: var(--text-dark);
-            letter-spacing: -0.02em;
-        }
-
-        h1 span {
-            background: var(--gold-gradient);
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-        }
-
-        .subtitle {
-            font-size: 1rem;
-            color: var(--text-light);
-            line-height: 1.6;
-            max-width: 580px;
-            margin: 0 auto 24px;
-        }
-
-        /* Buttons and CTAs */
-        .cta-group {
-            display: flex;
-            gap: 16px;
-            justify-content: center;
-            flex-wrap: wrap;
-            margin-bottom: 16px;
-        }
-
-        .btn {
-            font-family: 'Inter', sans-serif;
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
-            gap: 10px;
-            padding: 14px 28px;
-            font-weight: 600;
-            font-size: 0.95rem;
-            text-decoration: none;
-            border-radius: 12px;
-            transition: var(--transition-smooth);
-            cursor: pointer;
-        }
-
-        .btn-gold {
-            background: var(--gold-gradient);
-            color: white;
-            box-shadow: 0 4px 18px rgba(170, 124, 17, 0.2);
-            border: 1px solid transparent;
-        }
-
-        .btn-gold:hover {
-            box-shadow: 0 6px 24px rgba(170, 124, 17, 0.35);
-            transform: translateY(-2px);
-        }
-
-        .btn-outline {
-            background-color: transparent;
-            color: var(--text-dark);
-            border: 1.5px solid #E2E8F0;
-        }
-
-        .btn-outline:hover {
-            border-color: var(--primary-gold);
-            background-color: var(--gold-light);
-            color: var(--primary-gold-hover);
-            transform: translateY(-2px);
-        }
-
-        .btn svg {
-            width: 20px;
-            height: 20px;
-            fill: currentColor;
-        }
-
-        /* Address and Footer */
-        .address-box {
-            display: flex;
-            align-items: flex-start;
-            justify-content: center;
-            gap: 10px;
-            max-width: 500px;
-            margin: 24px auto 0;
-            padding-top: 20px;
-            border-top: 1px solid #F1F5F9;
-            color: var(--text-light);
-            font-size: 0.9rem;
-            line-height: 1.5;
-        }
-
-        .address-box svg {
-            width: 20px;
-            height: 20px;
-            color: var(--primary-gold);
-            flex-shrink: 0;
-            margin-top: 2px;
-        }
-
-        footer {
-            width: 100%;
-            padding: 16px 24px;
-            text-align: center;
-            font-size: 0.85rem;
-            color: var(--text-light);
-            z-index: 10;
-            opacity: 0;
-            animation: fade-in 1.2s ease forwards;
-        }
-
-        /* Animations */
-        @keyframes fade-in-up {
-            from {
-                opacity: 0;
-                transform: translateY(20px);
-            }
-
-            to {
-                opacity: 1;
-                transform: translateY(0);
-            }
-        }
-
-        @keyframes fade-in {
-            from {
-                opacity: 0;
-            }
-
-            to {
-                opacity: 1;
-            }
-        }
-
-        /* Responsive adjustments */
-        @media (max-width: 640px) {
-            .status-card {
-                padding: 32px 20px;
-                border-radius: 20px;
-            }
-
-            h1 {
-                font-size: 1.85rem;
-            }
-
-            .subtitle {
-                font-size: 0.95rem;
-                margin-bottom: 28px;
-            }
-
-            .cta-group {
-                flex-direction: column;
-                gap: 12px;
-                width: 100%;
-            }
-
-            .btn {
-                width: 100%;
-                padding: 16px 20px;
-            }
-
-            .address-box {
-                flex-direction: column;
-                align-items: center;
-                text-align: center;
-                font-size: 0.85rem;
-            }
-        }
-    </style>
-</head>
-
-<body>
-
-    <!-- Decorative Elements -->
-    <div class="decor-blob-1"></div>
-    <div class="decor-blob-2"></div>
-    <div class="decor-ring">
-        <div class="decor-ring-inner"></div>
-    </div>
-
-    <!-- Main Content -->
-    <main>
-        <!-- Brand / Logo -->
-        <div class="brand">
-            <img src="images/logo-bina-mitra-visitama.avif" alt="PT Bina Mitra Visitama Logo" class="logo">
-        </div>
-
-        <!-- Info Card -->
-        <div class="status-card">
-            <div class="badge">
-                <span class="badge-pulse"></span>
-                Under Construction
-            </div>
-
-            <h1>Situs Web Kami Sedang <span>Dalam Proses Pengerjaan</span></h1>
-            <p class="subtitle">Kami sedang mempersiapkan sesuatu yang luar biasa untuk Anda. Untuk sementara, Anda
-                tetap dapat menghubungi kami melalui layanan komunikasi di bawah ini.</p>
-
-            <div class="cta-group">
-                <!-- WhatsApp Button -->
-                <a href="https://wa.me/6287748534671?text=Halo%20PT%20Bina%20Mitra%20Visitama,%20saya%20ingin%20bertanya%20tentang%20layanan%20Anda."
-                    target="_blank" rel="noopener noreferrer" class="btn btn-gold">
-                    <svg viewBox="0 0 24 24">
-                        <path
-                            d="M12.004 2c-5.51 0-9.99 4.49-9.99 10 0 2 .53 3.89 1.45 5.56L2 22l4.62-1.36c1.61.88 3.44 1.36 5.38 1.36 5.51 0 9.99-4.49 9.99-10s-4.48-10-9.99-10zm5.95 14.19c-.27.76-1.38 1.4-1.9 1.45-.48.05-.96.22-3.13-.63-2.77-1.09-4.54-3.92-4.68-4.1-.14-.19-1.15-1.53-1.15-2.92 0-1.39.73-2.07 1-2.35.27-.27.59-.34.79-.34.2 0 .39.01.56.02.18.01.41-.07.64.48.24.58.82 2.01.89 2.15.07.14.12.31.02.51-.1.2-.15.31-.3.49-.15.17-.31.39-.45.52-.16.15-.32.31-.14.62.18.3.81 1.34 1.74 2.17.93.83 1.72 1.09 2.04 1.25.32.16.51.13.7-.08.19-.21.82-.95 1.04-1.28.22-.33.44-.27.75-.16.31.11 1.98.93 2.32 1.1.34.17.57.25.65.39.08.14.08.82-.19 1.58z" />
-                    </svg>
-                    Hubungi via WhatsApp
-                </a>
-
-                <!-- Email Button -->
-                <a href="mailto:binamitravisitama@gmail.com?subject=Tanya%20Layanan%20-%20PT%20Bina%20Mitra%20Visitama"
-                    class="btn btn-outline">
-                    <svg viewBox="0 0 24 24">
-                        <path
-                            d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z" />
-                    </svg>
-                    Kirim Email
-                </a>
-            </div>
-
-            <!-- Address Box -->
-            <div class="address-box">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
-                    stroke-linejoin="round">
-                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
-                    <circle cx="12" cy="10" r="3"></circle>
-                </svg>
-                <span><strong>Kantor Utama:</strong><br>Jl. Cempaka 1 No 18, Rengas, Ciputat Timur, Tangerang
-                    Selatan</span>
-            </div>
-        </div>
-    </main>
-
-    <!-- Footer -->
-    <footer>
-        <p>&copy; 2026 PT Bina Mitra Visitama. All rights reserved.</p>
-    </footer>
-
-</body>
-
+          },
+          {
+            "@type": "FAQPage",
+            "@id": "https://binamitravisitama.com/#faq",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "Berapa lama proses pendampingan sertifikasi Halal?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Lama proses pendampingan berkisar antara 1 hingga 2 bulan, tergantung pada kesiapan fasilitas produksi dan kelengkapan dokumen bahan baku Anda. Setelah diajukan melalui SIHALAL, proses audit LPH dan sidang fatwa MUI biasanya memerlukan waktu tambahan sekitar 15-20 hari kerja."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Apa perbedaan mendasar antara HACCP dan SLHS?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "HACCP adalah sistem keamanan pangan berbasis analisis bahaya dan titik kendali kritis untuk meminimalkan kontaminasi biologis, kimia, dan fisik pada makanan. Sedangkan SLHS (Sertifikat Laik Higiene Sanitasi) adalah bukti kepatuhan standar kebersihan, fasilitas sanitasi, dan kelayakan higiene tempat usaha pangan yang diterbitkan oleh Dinas Kesehatan/Kemenkes."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Apakah UMKM bisa mendapatkan pendampingan sertifikasi?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Tentu saja. Kami memiliki program pendampingan khusus UMKM dengan alur pengerjaan yang disederhanakan, penyusunan dokumen yang praktis, serta skema harga yang bersahabat untuk membantu pelaku usaha lokal naik kelas dan memenuhi standar regulasi nasional."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Bagaimana kualifikasi konsultan dari PT Bina Mitra Visitama?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Seluruh konsultan kami memiliki latar belakang pendidikan teknologi pangan, gizi, atau teknik industri. Mereka juga telah memegang sertifikasi kompetensi auditor keamanan pangan HACCP, sertifikasi Penyelia Halal resmi dari BNSP, serta berpengalaman mendampingi puluhan unit SPPG."
+                }
+              }
+            ]
+          }
+        ]
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
 </html>

@@ -1,0 +1,107 @@
+@import "tailwindcss";
+
+@theme {
+  --color-gold-primary: #C5A028;
+  --color-gold-hover: #AA7C11;
+  --color-gold-light: #F9F6ED;
+  --color-navy-dark: rgb(7 30 73);
+  --color-navy-medium: rgb(15 45 99);
+  --color-navy-light: rgb(25 65 135);
+  --color-text-dark: #0F172A;
+  --color-text-slate: #475569;
+  --font-outfit: "Urbanist", sans-serif;
+  --font-inter: "Urbanist", sans-serif;
+}
+
+/* Custom CSS Scroll Behavior & Lenis integration */
+html {
+  scroll-behavior: smooth;
+}
+
+html.lenis, html.lenis body {
+  height: auto;
+}
+
+.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+
+.lenis-smooth [data-lenis-prevent] {
+  overscroll-behavior: contain;
+}
+
+.lenis-stopped {
+  overflow: hidden;
+}
+
+/* Hide scrollbar for Chrome, Safari and Opera */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+/* Hide scrollbar for IE, Edge and Firefox */
+.no-scrollbar {
+  -ms-overflow-style: none;  /* IE and Edge */
+  scrollbar-width: none;  /* Firefox */
+}
+
+/* Animation utilities */
+@keyframes infinite-marquee {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+.animate-marquee {
+  display: flex;
+  width: max-content;
+  animation: infinite-marquee 40s linear infinite;
+}
+
+.animate-marquee:hover {
+  animation-play-state: paused;
+}
+
+/* Base custom resets */
+body {
+  font-family: var(--font-inter);
+  background-color: #FFFFFF;
+  color: var(--color-text-dark);
+  overflow-x: hidden;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-outfit);
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  background: #F8FAFC;
+}
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, var(--color-gold-primary) 0%, var(--color-gold-hover) 100%);
+  border-radius: 5px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-gold-hover);
+}
+
+/* Custom Cursor support */
+@media (pointer: fine) {
+  a, button, [role="button"], select, input, textarea {
+    cursor: none !important;
+  }
+  body {
+    cursor: none;
+  }
+}
+
+/* Modern Geometric Batik Patterns */
+.bg-batik {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80' viewBox='0 0 80 80'%3E%3Cg fill='%23C5A028' fill-opacity='0.025'%3E%3Cpath d='M40 0l40 40-40 40L0 40z'/%3E%3Ccircle cx='40' cy='40' r='12'/%3E%3Ccircle cx='40' cy='40' r='20' fill='none' stroke='%23C5A028' stroke-opacity='0.025' stroke-width='2'/%3E%3C/g%3E%3C/svg%3E");
+}
+.bg-batik-dark {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80' viewBox='0 0 80 80'%3E%3Cg fill='%23C5A028' fill-opacity='0.015'%3E%3Cpath d='M40 0l40 40-40 40L0 40z'/%3E%3Ccircle cx='40' cy='40' r='12'/%3E%3Ccircle cx='40' cy='40' r='20' fill='none' stroke='%23C5A028' stroke-opacity='0.015' stroke-width='2'/%3E%3C/g%3E%3C/svg%3E");
+}

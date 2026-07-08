@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+
+# Disallow admin or private paths
+Disallow: /assets/
+
+# Sitemap
+Sitemap: https://binamitravisitama.com/sitemap.xml
