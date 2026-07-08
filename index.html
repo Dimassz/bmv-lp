@@ -3,7 +3,7 @@
 
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
     <title>PT Bina Mitra Visitama - Website Under Construction</title>
     <meta name="description"
         content="Website PT Bina Mitra Visitama sedang dalam proses pengerjaan. Hubungi kami melalui WhatsApp atau Email untuk info lebih lanjut.">
@@ -34,9 +34,10 @@
 
         html,
         body {
-            height: 100vh;
-            height: -webkit-fill-available;
-            overflow: hidden;
+            width: 100%;
+            min-height: 100%;
+            min-height: -webkit-fill-available;
+            overflow-x: hidden;
         }
 
         body {
@@ -48,6 +49,15 @@
             justify-content: space-between;
             align-items: center;
             position: relative;
+        }
+
+        /* Desktop/larger screens layout: Lock to 1 screen, no scroll */
+        @media (min-width: 768px) and (min-height: 650px) {
+            html,
+            body {
+                height: 100vh;
+                overflow: hidden;
+            }
         }
 
         /* Decorative Elements */
