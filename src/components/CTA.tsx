@@ -21,22 +21,22 @@ export default function CTA() {
           Konsultasikan kebutuhan sertifikasi Halal, HACCP, atau SLHS dengan konsultan ahli kami sekarang secara gratis.
         </p>
 
-        <div className="flex flex-col sm:flex-row items-center justify-center gap-4 max-w-md mx-auto">
+        <div className="flex flex-col sm:flex-row items-center justify-center gap-3 max-w-lg mx-auto">
           <a
             href="https://wa.me/6287748534671?text=Halo%20PT%20Bina%20Mitra%20Visitama,%20saya%20ingin%20berkonsultasi."
             target="_blank"
             rel="noopener noreferrer"
-            className="w-full sm:w-auto inline-flex items-center justify-center gap-3 px-8 py-4 bg-gradient-to-r from-gold-primary to-gold-hover text-white font-semibold rounded-full shadow-lg shadow-gold-primary/20 hover:shadow-xl hover:shadow-gold-primary/30 transition-all duration-300 transform hover:-translate-y-0.5"
+            className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3 bg-gradient-to-r from-gold-primary to-gold-hover text-white text-sm font-semibold rounded-full shadow-lg shadow-gold-primary/20 hover:shadow-xl hover:shadow-gold-primary/30 transition-all duration-300 transform hover:-translate-y-0.5"
           >
-            <i className="fa-brands fa-whatsapp text-lg"></i>
+            <i className="fa-brands fa-whatsapp text-base"></i>
             Hubungi via WhatsApp
           </a>
 
           <a
             href="mailto:binamitravisitama@gmail.com?subject=Tanya%20Pendampingan%20Sertifikasi%20-%20PT%20Bina%20Mitra%20Visitama"
-            className="w-full sm:w-auto inline-flex items-center justify-center gap-3 px-8 py-4 bg-navy-medium border border-navy-light text-white font-semibold rounded-full hover:border-gold-primary transition-all duration-300"
+            className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3 bg-navy-medium border border-navy-light text-white text-sm font-semibold rounded-full hover:border-gold-primary transition-all duration-300"
           >
-            <i className="fa-regular fa-envelope text-lg"></i>
+            <i className="fa-regular fa-envelope text-base"></i>
             Kirim Email Resmi
           </a>
         </div>

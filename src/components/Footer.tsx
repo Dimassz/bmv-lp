@@ -10,7 +10,7 @@ export default function Footer() {
           <img
             src="/images/logo-bina-mitra-visitama.avif"
             alt="PT Bina Mitra Visitama"
-            className="h-10 w-auto object-contain self-start filter brightness-0 invert"
+            className="h-10 w-auto object-contain self-start"
           />
           <p className="text-xs md:text-sm text-slate-400 font-light leading-relaxed mt-2">
             <strong>PT Bina Mitra Visitama</strong> adalah perusahaan konsultan pendampingan sertifikasi dan implementasi sistem jaminan produk Halal BPJPH, keamanan pangan (HACCP), serta Sertifikat Laik Higiene Sanitasi (SLHS) tepercaya di Indonesia.
@@ -63,6 +63,10 @@ export default function Footer() {
             <li className="flex items-center gap-2.5">
               <i className="fa-brands fa-instagram text-white text-base w-4 text-center shrink-0"></i>
               <a href="https://www.instagram.com/binamitravisitama/" target="_blank" rel="noopener noreferrer" className="hover:text-gold-primary transition-colors">@binamitravisitama</a>
+            </li>
+            <li className="flex items-center gap-2.5">
+              <i className="fa-brands fa-tiktok text-white text-base w-4 text-center shrink-0"></i>
+              <a href="https://www.tiktok.com/@binamitravisitama" target="_blank" rel="noopener noreferrer" className="hover:text-gold-primary transition-colors">@binamitravisitama</a>
             </li>
           </ul>
         </div>

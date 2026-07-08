@@ -75,7 +75,7 @@ export default function Highlights() {
           >
             <div className="relative rounded-3xl overflow-hidden shadow-2xl border-4 border-navy-medium bg-navy-medium group">
               <img
-                src="/images/sppg_kitchen_compliance.avif"
+                src="/images/dapur-sppg.avif"
                 alt="Pendampingan SPPG PT Bina Mitra Visitama"
                 className="w-full h-auto object-cover max-h-[380px] group-hover:scale-105 transition-transform duration-700"
               />
