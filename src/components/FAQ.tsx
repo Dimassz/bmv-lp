@@ -48,20 +48,28 @@ export default function FAQ() {
 
   const faqs = [
     {
-      question: "Berapa lama proses pendampingan sertifikasi Halal?",
-      answer: "Lama proses pendampingan berkisar antara 1 hingga 2 bulan, tergantung pada kesiapan fasilitas produksi dan kelengkapan dokumen bahan baku Anda. Setelah diajukan melalui SIHALAL, proses audit LPH dan sidang fatwa MUI biasanya memerlukan waktu tambahan sekitar 15-20 hari kerja."
+      question: "Jenis produk apa saja yang bisa mendapatkan sertifikasi halal?",
+      answer: "Produk yang dapat diajukan untuk sertifikasi halal meliputi makanan, minuman, obat-obatan, kosmetik, barang konsumsi (seperti bahan kimia penunjang, produk pembersih, bahan kulit, penyaring air), hingga layanan jasa penyaluran produk seperti logistik dan ritel sesuai regulasi Kepkaban No 141 Tahun 2021."
     },
     {
-      question: "Apa perbedaan mendasar antara HACCP dan SLHS?",
-      answer: "HACCP adalah sistem keamanan pangan berbasis analisis bahaya dan titik kendali kritis untuk meminimalkan kontaminasi biologis, kimia, dan fisik pada makanan. Sedangkan SLHS (Sertifikat Laik Higiene Sanitasi) adalah bukti kepatuhan standar kebersihan, fasilitas sanitasi, dan kelayakan higiene tempat usaha pangan yang diterbitkan oleh Dinas Kesehatan/Kemenkes."
+      question: "Berapa lama masa aktif dari sertifikat halal?",
+      answer: "Berdasarkan ketentuan regulasi UU No. 6 Tahun 2023 terbaru, sertifikat halal yang diterbitkan kini memiliki masa berlaku seumur hidup selama tidak ada perubahan bahan atau proses produksi."
     },
     {
-      question: "Apakah UMKM bisa mendapatkan pendampingan sertifikasi?",
-      answer: "Tentu saja. Kami memiliki program pendampingan khusus UMKM dengan alur pengerjaan yang disederhanakan, penyusunan dokumen yang praktis, serta skema harga yang bersahabat untuk membantu pelaku usaha lokal naik kelas dan memenuhi standar regulasi nasional."
+      question: "Apakah ada biaya untuk pengurusan Sertifikasi Halal?",
+      answer: "Ya, proses pengurusan sertifikat halal reguler dikenakan biaya resmi yang meliputi biaya registrasi di BPJPH & LPH, tarif audit/pemeriksaan kehalalan produk oleh LPH, serta biaya administrasi penunjang. Nominal pastinya bervariasi bergantung pada skala bisnis, jenis produk, bahan baku, serta lokasi operasional usaha Anda."
     },
     {
-      question: "Bagaimana kualifikasi konsultan dari PT Bina Mitra Visitama?",
-      answer: "Seluruh konsultan kami memiliki latar belakang pendidikan teknologi pangan, gizi, atau teknik industri. Mereka juga telah memegang sertifikasi kompetensi auditor keamanan pangan HACCP, sertifikasi Penyelia Halal resmi dari BNSP, serta berpengalaman mendampingi puluhan unit SPPG."
+      question: "Haruskah semua bahan baku yang digunakan memiliki sertifikat halal tersendiri?",
+      answer: "Tidak selalu wajib. Bahan baku di luar turunan hewani (selain biota laut), perisa (flavor), wewangian (fragrance), penyedap rasa (seasoning), dan premiks vitamin dapat menggunakan dokumen pengganti seperti spesifikasi teknis produk, alur proses produksi, atau kuesioner asal-usul bahan. Bahan kategori 'Bahan Tidak Kritis' bahkan tidak membutuhkan dokumen pendukung tersebut."
+    },
+    {
+      question: "Bagaimana alur mendaftar sertifikasi halal secara umum?",
+      answer: "Alur sertifikasi halal jalur reguler meliputi: Penyusunan panduan tertulis Sistem Jaminan Produk Halal (SJPH), penerapan poin SJPH pada operasional harian, registrasi permohonan melalui portal SIHALAL, mengunggah data pendukung bahan baku, memilih Lembaga Pemeriksa Halal (LPH) untuk diaudit, menyelesaikan perbaikan temuan audit LPH jika ada, penetapan kehalalan dalam Sidang Fatwa, dan terakhir penerbitan Sertifikat Halal resmi."
+    },
+    {
+      question: "Berapa lama estimasi waktu pembuatan sertifikat halal?",
+      answer: "Estimasi waktu tercepat adalah sekitar 21 hari kerja sejak dokumen dinyatakan lengkap. Rincian prosesnya meliputi verifikasi dokumen dan penunjukan LPH (2 hari), pengujian sampel & audit lapangan oleh LPH (sekitar 15 hari tergantung kompleksitas), sidang penetapan Komisi Fatwa (3 hari), dan penerbitan dokumen sertifikat final (1 hari)."
     }
   ];
 

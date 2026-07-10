@@ -9,6 +9,7 @@ import Partners from './components/Partners';
 import Sektors from './components/Sektors';
 import Services from './components/Services';
 import HowItWorks from './components/HowItWorks';
+import DocumentationGallery from './components/DocumentationGallery';
 import FAQ from './components/FAQ';
 import CTA from './components/CTA';
 import Footer from './components/Footer';
@@ -49,6 +50,7 @@ export default function App() {
         <Sektors />
         <Services />
         <HowItWorks />
+        <DocumentationGallery />
         <FAQ />
         <CTA />
       </main>

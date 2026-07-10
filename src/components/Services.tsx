@@ -67,7 +67,7 @@ export default function Services() {
         </div>
 
         {/* Tab Buttons */}
-        <div className="flex justify-center flex-wrap gap-2 md:gap-4 mb-12">
+        <div className="grid grid-cols-2 md:flex md:justify-center md:flex-wrap gap-2 md:gap-4 mb-12 w-full">
           {categories.map((cat) => {
             const Icon = cat.icon;
             const isActive = activeTab === cat.id;
@@ -75,14 +75,14 @@ export default function Services() {
               <button
                 key={cat.id}
                 onClick={() => setActiveTab(cat.id)}
-                className={`flex items-center gap-2 px-5 py-3 rounded-full text-sm font-semibold transition-all duration-300 ${
+                className={`flex items-center justify-center gap-1.5 px-2 py-3 md:px-5 md:py-3 rounded-full text-[11px] md:text-sm font-semibold transition-all duration-300 w-full md:w-auto ${
                   isActive
                     ? 'bg-navy-dark text-white shadow-md shadow-navy-dark/10'
                     : 'bg-slate-50 text-slate-600 hover:bg-slate-100'
                 }`}
               >
-                <Icon size={16} className={isActive ? 'text-gold-primary' : 'text-slate-400'} />
-                {cat.label}
+                <Icon size={14} className={`${isActive ? 'text-gold-primary' : 'text-slate-400'} shrink-0`} />
+                <span className="truncate">{cat.label}</span>
               </button>
             );
           })}

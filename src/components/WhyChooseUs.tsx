@@ -15,7 +15,7 @@ export default function WhyChooseUs() {
     },
     {
       icon: UserCheck,
-      title: "Auditor & Konsultan Ahli",
+      title: "Tenaga Ahli & Konsultan",
       desc: "Tim profesional berpengalaman lebih dari 5 tahun bersertifikasi BNSP resmi."
     },
     {
@@ -27,6 +27,23 @@ export default function WhyChooseUs() {
 
   return (
     <section id="tentang" className="py-24 bg-white bg-batik rounded-t-[40px] md:rounded-t-[48px] rounded-b-[40px] md:rounded-b-[48px] relative z-20 -mt-12 shadow-xl border-t border-slate-100/50 overflow-hidden">
+      {/* Scroll Split Gate Transition Overlay */}
+      <div className="absolute inset-0 pointer-events-none z-40 flex overflow-hidden">
+        <motion.div
+          initial={{ x: "0%" }}
+          whileInView={{ x: "-100%" }}
+          viewport={{ once: true, margin: "-50px 0px" }}
+          transition={{ duration: 1.2, ease: [0.77, 0, 0.175, 1] }}
+          className="w-1/2 h-full bg-white border-r border-slate-50"
+        />
+        <motion.div
+          initial={{ x: "0%" }}
+          whileInView={{ x: "100%" }}
+          viewport={{ once: true, margin: "-50px 0px" }}
+          transition={{ duration: 1.2, ease: [0.77, 0, 0.175, 1] }}
+          className="w-1/2 h-full bg-white border-l border-slate-50"
+        />
+      </div>
       {/* Side Decoration Elements */}
       <img src="/images/decoration-3.avif" alt="" className="hidden lg:block absolute left-4 top-1/4 -translate-y-1/2 w-36 xl:w-44 opacity-30 pointer-events-none select-none z-0" />
       <img src="/images/decoration-1.avif" alt="" className="hidden lg:block absolute right-4 bottom-1/4 translate-y-1/2 w-36 xl:w-44 opacity-30 pointer-events-none select-none z-0" />

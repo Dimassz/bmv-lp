@@ -19,9 +19,9 @@ export default function HowItWorks() {
     { num: "01", title: "Konsultasi Awal, Pre Assesment & Gap Analysis", desc: "Evaluasi awal kondisi fisik dapur, higiene sanitasi, dan alur proses gizi SPPG untuk mendeteksi kesiapan sertifikasi." },
     { num: "02", title: "Penyusunan Dokumen & Prosedur", desc: "Penyusunan Manual SJPH (Halal), SOP Higiene (SSOP), GMP, serta dokumen pengajuan SLHS sesuai regulasi resmi." },
     { num: "03", title: "Pelatihan Tim Internal", desc: "Edukasi intensif kompetensi penyelia halal, penanganan higiene makanan, dan kepatuhan GMP bagi seluruh kru dapur." },
-    { num: "04", title: "Simulasi Internal Audit", desc: "Audit simulasi internal oleh tim ahli kami untuk mematangkan kesiapan dokumen dan fisik operasional dapur." },
-    { num: "05", title: "External Audit", desc: "Pengajuan resmi serta pendampingan penuh mendampingi auditor lembaga pemeriksa resmi saat kunjungan lapangan." },
-    { num: "06", title: "Perbaikan Temuan Audit & Terbit Sertifikasi", desc: "Penyelesaian cepat atas saran perbaikan auditor hingga sertifikat Halal, HACCP, atau SLHS terbit resmi." }
+    { num: "04", title: "Simulasi Evaluasi Internal", desc: "Simulasi evaluasi internal oleh tim ahli kami untuk mematangkan kesiapan dokumen dan fisik operasional dapur." },
+    { num: "05", title: "Verifikasi Lapangan", desc: "Pengajuan resmi serta pendampingan penuh saat proses verifikasi dan audit oleh lembaga pemeriksa resmi saat kunjungan lapangan." },
+    { num: "06", title: "Perbaikan Temuan & Terbit Sertifikasi", desc: "Penyelesaian cepat atas saran perbaikan atau temuan hasil verifikasi hingga sertifikat Halal, HACCP, atau SLHS terbit resmi." }
   ];
 
   return (
