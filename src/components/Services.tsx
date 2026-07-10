@@ -14,12 +14,16 @@ export default function Services() {
 
   const serviceData = {
     sertifikasi: [
-      { name: "Pendampingan Sertifikasi Halal BPJPH", desc: "Pendampingan end-to-end dari pendaftaran akun SIHALAL, penyusunan manual SJPH, audit, hingga terbit sertifikat Halal resmi.", popular: true },
-      { name: "Sertifikasi Laik Higiene Sanitasi (SLHS)", desc: "Sertifikat kelayakan higiene sanitasi dapur dari Dinas Kesehatan/Kemenkes untuk SPPG, restoran, dan katering.", popular: true },
-      { name: "Sertifikasi Keamanan Pangan HACCP", desc: "Penyusunan rencana hazard analysis critical control point terperinci untuk jaminan keamanan mutu pangan.", popular: true },
-      { name: "Registrasi Izin Edar BPOM MD/ML", desc: "Layanan pendaftaran izin edar BPOM MD/ML produk pangan olahan dalam dan luar negeri.", popular: false },
-      { name: "Sertifikasi Cara Pembuatan Kosmetika yang Baik (CPKB)", desc: "Pendampingan standar manufaktur kosmetik higienis untuk maklon dan pemilik brand skincare.", popular: false },
-      { name: "Sertifikasi Sistem Manajemen Mutu (ISO 9001 / 22000)", desc: "Implementasi standar manajemen mutu internasional untuk efisiensi bisnis dan keamanan pangan terpadu.", popular: false }
+      { name: "Sertifikasi HALAL (BPJPH)", desc: "Pendampingan end-to-end registrasi SIHALAL, penyusunan manual SJPH, hingga terbit sertifikat halal resmi.", popular: true },
+      { name: "Sertifikasi Keamanan Pangan HACCP", desc: "Analisis bahaya dan titik kendali kritis untuk jaminan standar mutu produk pangan nasional.", popular: true },
+      { name: "Sertifikasi Sistem Manajemen Mutu (ISO 9001)", desc: "Implementasi standar manajemen bisnis internasional untuk optimalisasi sistem & mutu organisasi.", popular: false },
+      { name: "Sertifikasi Manajemen Keamanan Pangan (ISO 22000)", desc: "Standar terpadu pengelolaan risiko keamanan pangan dari hulu ke hilir.", popular: false },
+      { name: "Sertifikasi Good Manufacturing Practices (GMP)", desc: "Penerapan standar dasar kelayakan pengolahan produk pangan, obat, dan kosmetik secara aman.", popular: false },
+      { name: "Sertifikat Laik Higiene Sanitasi (Food Safety / SLHS)", desc: "Sertifikat higiene sanitasi Kemenkes/Dinkes untuk kelayakan dapur SPPG, restoran, dan katering.", popular: true },
+      { name: "Sertifikasi Standar Nasional Indonesia (SNI)", desc: "Bimbingan kepatuhan mutu produk industri agar memenuhi standar sertifikasi SNI resmi.", popular: false },
+      { name: "Sertifikasi Tingkat Komponen Dalam Negeri (TKDN)", desc: "Fasilitasi perhitungan nilai TKDN untuk kepatuhan tender pengadaan barang dan jasa pemerintah.", popular: false },
+      { name: "Registrasi Izin Edar BPOM (MD / ML)", desc: "Pendaftaran izin edar resmi BPOM untuk produk obat, kosmetik, serta pangan olahan industri.", popular: false },
+      { name: "Sertifikasi Sistem Manajemen K3 (SMK3)", desc: "Sertifikasi audit keselamatan & kesehatan kerja perusahaan sesuai regulasi Kementerian Ketenagakerjaan.", popular: false }
     ],
     implementasi: [
       { name: "Implementasi HACCP", desc: "Penyusunan rencana hazard analysis critical control point terperinci untuk manufaktur pangan.", popular: true },

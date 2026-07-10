@@ -33,8 +33,8 @@ export default function CustomCursor() {
         const dx = position.x - prev.x;
         const dy = position.y - prev.y;
         return {
-          x: prev.x + dx * 0.15,
-          y: prev.y + dy * 0.15,
+          x: prev.x + dx * 0.35,
+          y: prev.y + dy * 0.35,
         };
       });
       requestRef = requestAnimationFrame(updateTrail);
@@ -77,7 +77,7 @@ export default function CustomCursor() {
     <div className="hidden lg:block pointer-events-none fixed inset-0 z-50">
       {/* Dot */}
       <div
-        className="fixed top-0 left-0 w-2 h-2 -translate-x-1/2 -translate-y-1/2 rounded-full bg-gold-primary transition-transform duration-100 ease-out"
+        className="fixed top-0 left-0 w-2 h-2 -translate-x-1/2 -translate-y-1/2 rounded-full bg-gold-primary"
         style={{ left: `${position.x}px`, top: `${position.y}px` }}
       />
       {/* Trail Ring */}
