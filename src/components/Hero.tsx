@@ -2,7 +2,7 @@ import { motion } from 'framer-motion';
 import { ArrowRight } from 'lucide-react';
 
 export default function Hero() {
-  const headlineWords = "Sertifikasi Halal, HACCP & SLHS untuk SPPG Nasional".split(" ");
+  const headlineWords = "Your Trusted Partner in Certification Success".split(" ");
 
   const containerVariants = {
     hidden: { opacity: 0 },
@@ -57,7 +57,7 @@ export default function Hero() {
                   variants={wordVariants}
                   className="inline-block mr-[0.25em]"
                 >
-                  {word === "Halal," || word === "HACCP" || word === "&" || word === "SLHS" ? (
+                  {word === "Partner" || word === "Certification" || word === "Success" ? (
                     <span className="text-[#C5A028] font-serif italic font-normal">
                       {word}
                     </span>
@@ -75,9 +75,8 @@ export default function Hero() {
               transition={{ duration: 0.8, delay: 0.6, ease: [0.16, 1, 0.3, 1] as any }}
               className="mt-6 text-sm md:text-base text-slate-400 max-w-2xl leading-relaxed font-light"
             >
-              Partner strategis pendampingan pemenuhan regulasi gizi nasional. Kami memfasilitasi sertifikasi <span className="font-semibold text-navy-dark">Halal BPJPH</span>, sistem mutu keamanan pangan <span className="font-semibold text-navy-dark">HACCP</span>, dan Sertifikat Laik Higiene Sanitasi <span className="font-semibold text-navy-dark">SLHS</span> untuk Satuan Pelayanan Pemenuhan Gizi (SPPG) di seluruh Indonesia.
+              Membantu perusahaan memenuhi standar nasional dan internasional melalui layanan konsultasi, pelatihan, dan pendampingan sertifikasi yang profesional, efektif, dan terpercaya.
             </motion.p>
-
             {/* CTAs */}
             <motion.div
               initial={{ opacity: 0, y: 20 }}

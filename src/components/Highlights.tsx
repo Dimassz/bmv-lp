@@ -108,7 +108,7 @@ export default function Highlights() {
             <div className="absolute left-2 bottom-2 sm:-left-4 sm:bottom-6 bg-navy-medium text-white p-3 sm:p-5 rounded-xl sm:rounded-2xl shadow-xl flex items-center gap-2.5 sm:gap-3 border border-navy-light/35">
               <div className="text-2xl sm:text-3xl font-extrabold text-gold-primary">80+</div>
               <div className="text-[8px] sm:text-[10px] uppercase tracking-wider font-semibold text-slate-300">
-                SPPG Telah<br />Terakreditasi
+                SPPG Telah<br />Tersertifikasi
               </div>
             </div>
           </motion.div>

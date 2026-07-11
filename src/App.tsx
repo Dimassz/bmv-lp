@@ -3,6 +3,7 @@ import Lenis from 'lenis';
 import Navbar from './components/Navbar';
 import CustomCursor from './components/CustomCursor';
 import Hero from './components/Hero';
+import DidYouKnow from './components/DidYouKnow';
 import WhyChooseUs from './components/WhyChooseUs';
 import Highlights from './components/Highlights';
 import Partners from './components/Partners';
@@ -44,6 +45,9 @@ export default function App() {
       <Navbar />
       <main className="w-full overflow-x-hidden">
         <Hero />
+        
+        <DidYouKnow />
+
         <WhyChooseUs />
         <Highlights />
         <Partners />

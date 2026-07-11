@@ -1,8 +1,7 @@
+# https://binamitravisitama.com/robots.txt
 User-agent: *
 Allow: /
-
-# Disallow admin or private paths
 Disallow: /assets/
 
-# Sitemap
+# Sitemaps
 Sitemap: https://binamitravisitama.com/sitemap.xml

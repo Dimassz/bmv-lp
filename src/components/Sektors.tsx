@@ -7,7 +7,7 @@ export default function Sektors() {
       title: "Gizi & Institusi Publik",
       icon: Hospital,
       desc: "Pendampingan kepatuhan gizi dan higienitas untuk program nasional dan fasilitas kesehatan.",
-      subSectors: ["Satuan Pelayanan Pemenuhan Gizi (SPPG)", "Dapur MBG (Makan Bergizi Gratis)", "Instalasi Gizi Rumah Sakit (Tipe A, B, & C)"]
+      subSectors: ["Satuan Pelayanan Pemenuhan Gizi (SPPG)", "Instalasi Gizi Rumah Sakit (Tipe A, B, & C)"]
     },
     {
       title: "Horeka & Jasa Boga",
@@ -42,7 +42,7 @@ export default function Sektors() {
       <img src="/images/decoration-1.avif" alt="" className="hidden lg:block absolute right-4 bottom-1/4 translate-y-1/2 w-36 xl:w-44 opacity-30 pointer-events-none select-none z-0" />
 
       <div className="max-w-7xl mx-auto px-6 relative z-10">
-        
+
         {/* Section Title */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-end mb-16 border-b border-slate-200/60 pb-10">
           <div className="lg:col-span-6">
@@ -72,9 +72,8 @@ export default function Sektors() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ duration: 0.6, delay: index * 0.1 }}
-                className={`group bg-white border border-slate-100 rounded-3xl p-8 shadow-sm hover:shadow-xl hover:border-gold-primary/20 transition-all duration-300 flex flex-col justify-between ${
-                  index === 4 ? "md:col-span-2 lg:col-span-1" : ""
-                }`}
+                className={`group bg-white border border-slate-100 rounded-3xl p-8 shadow-sm hover:shadow-xl hover:border-gold-primary/20 transition-all duration-300 flex flex-col justify-between ${index === 4 ? "md:col-span-2 lg:col-span-1" : ""
+                  }`}
               >
                 <div>
                   {/* Header Row */}

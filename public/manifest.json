@@ -1,0 +1,17 @@
+{
+  "name": "PT Bina Mitra Visitama",
+  "short_name": "BMV",
+  "description": "Konsultan Sertifikasi Halal, HACCP, ISO & SLHS Terpercaya di Indonesia",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#0A1628",
+  "lang": "id",
+  "icons": [
+    {
+      "src": "/images/favicon.ico",
+      "sizes": "48x48",
+      "type": "image/x-icon"
+    }
+  ]
+}

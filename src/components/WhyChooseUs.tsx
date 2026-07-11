@@ -53,7 +53,7 @@ export default function WhyChooseUs() {
 
       <div className="max-w-7xl mx-auto px-6 relative z-10">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
-          
+
           {/* Left Column: Tentang Kami */}
           <motion.div
             initial={{ opacity: 0, x: -30 }}
@@ -73,7 +73,7 @@ export default function WhyChooseUs() {
               Kami adalah perusahaan konsultan profesional yang menyediakan layanan pendampingan sertifikasi dan implementasi sistem manajemen keamanan pangan, higiene sanitasi, dan jaminan produk halal terintegrasi.
             </p>
             <p className="text-slate-500 text-sm md:text-base font-light leading-relaxed">
-              Dengan berfokus pada regulasi sertifikasi Halal BPJPH, HACCP, dan SLHS (Sertifikat Laik Higiene Sanitasi), kami bertindak sebagai mitra strategis untuk memastikan operasional dapur SPPG dan industri pangan Anda patuh hukum nasional.
+              Dengan berfokus pada regulasi sertifikasi Halal BPJPH, HACCP, dan SLHS (Sertifikat Laik Higiene Sanitasi), kami bertindak sebagai mitra strategis untuk memastikan operasional dapur SPPG dan industri pangan Anda patuh regulasi nasional.
             </p>
           </motion.div>
 
@@ -82,7 +82,7 @@ export default function WhyChooseUs() {
             <h3 className="text-sm font-bold text-slate-400 uppercase tracking-widest mb-8 text-center lg:text-left">
               — Keunggulan Utama Kami
             </h3>
-            
+
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
               {cards.map((card, index) => {
                 const Icon = card.icon;
@@ -109,7 +109,7 @@ export default function WhyChooseUs() {
               })}
             </div>
           </div>
-          
+
         </div>
       </div>
     </section>
