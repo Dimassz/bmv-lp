@@ -60,7 +60,7 @@ export default function Hero() {
             className="mt-10 flex flex-col sm:flex-row items-center gap-4 w-full sm:w-auto z-20"
           >
             <a
-              href="https://wa.me/6287748534671?text=Halo%20PT%20Bina%20Mitra%20Visitama,%20saya%20ingin%20berkonsultasi%20mengenai%20sertifikasi%20Halal%20HACCP%20SLHS%20untuk%20SPPG."
+              href="https://wa.me/6287748534671?text=Halo%20PT%20Bina%20Mitra%20Visitama,%20saya%20ingin%20berkonsultasi%20mengenai%20layanan%20sertifikasi%20(Halal,%20HACCP,%20SLHS,%20ISO,%20TKDN,%20SNI,%20BPOM)."
               target="_blank"
               rel="noopener noreferrer"
               className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-8 py-4 bg-[#C5A028] hover:bg-[#AA7C11] text-white font-semibold rounded-full shadow-lg shadow-[#C5A028]/25 transition-all duration-300 transform hover:-translate-y-0.5"

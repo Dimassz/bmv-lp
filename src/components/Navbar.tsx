@@ -67,7 +67,7 @@ export default function Navbar() {
         {/* Right CTA Button Container */}
         <div className="hidden md:flex w-60 justify-end items-center">
           <a
-            href="https://wa.me/6287748534671?text=Halo%20PT%20Bina%20Mitra%20Visitama,%20saya%20tertarik%20untuk%20konsultasi%20mengenai%20layanan%20sertifikasi."
+            href="https://wa.me/6287748534671?text=Halo%20PT%20Bina%20Mitra%20Visitama,%20saya%20ingin%20berkonsultasi%20mengenai%20layanan%20sertifikasi%20(Halal,%20HACCP,%20SLHS,%20ISO,%20TKDN,%20SNI,%20BPOM)."
             target="_blank"
             rel="noopener noreferrer"
             className="px-6 py-2.5 bg-gold-primary hover:bg-gold-hover text-white text-sm font-semibold rounded-full shadow-md hover:shadow-lg transition-all duration-300 transform hover:-translate-y-0.5"
@@ -102,7 +102,7 @@ export default function Navbar() {
             </a>
           ))}
           <a
-            href="https://wa.me/6287748534671?text=Halo%20PT%20Bina%20Mitra%20Visitama"
+            href="https://wa.me/6287748534671?text=Halo%20PT%20Bina%20Mitra%20Visitama,%20saya%20ingin%20berkonsultasi%20mengenai%20layanan%20sertifikasi%20(Halal,%20HACCP,%20SLHS,%20ISO,%20TKDN,%20SNI,%20BPOM)."
             target="_blank"
             rel="noopener noreferrer"
             onClick={() => setIsMobileMenuOpen(false)}
