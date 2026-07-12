@@ -74,7 +74,7 @@ export default function CustomCursor() {
   if (!isVisible) return null;
 
   return (
-    <div className="hidden lg:block pointer-events-none fixed inset-0 z-50">
+    <div className="hidden lg:block pointer-events-none fixed inset-0 z-[9999]">
       {/* Dot */}
       <div
         className="fixed top-0 left-0 w-2 h-2 -translate-x-1/2 -translate-y-1/2 rounded-full bg-gold-primary"

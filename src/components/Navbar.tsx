@@ -34,13 +34,18 @@ export default function Navbar() {
     >
       <div className="max-w-7xl mx-auto px-6 flex items-center justify-between">
         {/* Left Logo Container */}
-        <div className="w-60 flex items-center">
+        <div className="w-[320px] flex items-center">
           <a href="#" className="flex items-center gap-3">
             <img
-              src="/images/logo-bina-mitra-visitama.avif"
+              src="/images/logo-navbar-bina-mitra-visitama.avif"
               alt="PT Bina Mitra Visitama"
-              className="h-10 w-auto object-contain"
+              className="h-10 sm:h-11 w-auto object-contain"
             />
+            <span className={`font-extrabold tracking-wide text-xs sm:text-[13px] font-outfit uppercase hidden sm:inline-block leading-none transition-colors duration-300 ${
+              isScrolled ? 'text-navy-dark' : 'text-white'
+            }`}>
+              PT Bina Mitra Visitama
+            </span>
           </a>
         </div>
 
@@ -50,7 +55,9 @@ export default function Navbar() {
             <a
               key={link.name}
               href={link.href}
-              className="text-sm font-medium text-slate-600 hover:text-gold-primary transition-colors"
+              className={`text-sm font-medium transition-colors ${
+                isScrolled ? 'text-slate-600 hover:text-gold-primary' : 'text-white/90 hover:text-[#C5A028]'
+              }`}
             >
               {link.name}
             </a>
@@ -72,7 +79,9 @@ export default function Navbar() {
         {/* Mobile Toggle */}
         <button
           onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
-          className="md:hidden p-2 text-slate-700 hover:text-gold-primary transition-colors"
+          className={`md:hidden p-2 transition-colors ${
+            isScrolled ? 'text-slate-700 hover:text-gold-primary' : 'text-white hover:text-[#C5A028]'
+          }`}
           aria-label="Toggle menu"
         >
           {isMobileMenuOpen ? <X size={24} /> : <Menu size={24} />}

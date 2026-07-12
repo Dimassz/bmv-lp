@@ -7,9 +7,7 @@ export default function DidYouKnow() {
   const isInView = useInView(ref, { once: true, margin: "-80px" });
 
   return (
-    <section ref={ref} className="relative z-30 py-20 overflow-hidden">
-      {/* Subtle background wash */}
-      <div className="absolute inset-0 bg-gradient-to-b from-white via-slate-50/80 to-white pointer-events-none" />
+    <section ref={ref} className="py-24 bg-gold-light bg-batik rounded-t-[40px] md:rounded-t-[48px] rounded-b-[40px] md:rounded-b-[48px] relative z-20 shadow-xl border-t border-slate-100/50 overflow-hidden">
 
       <div className="max-w-6xl mx-auto px-6 relative z-10">
         {/* Card wrapper — slides up with scale */}
