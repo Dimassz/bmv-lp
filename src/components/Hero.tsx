@@ -28,7 +28,7 @@ export default function Hero() {
           {/* Tagline */}
           <div className="flex items-center gap-2 mb-6">
             <span className="w-8 h-[2px] bg-[#C5A028]"></span>
-            <span className="text-xs font-bold tracking-widest text-[#C5A028] uppercase font-outfit">PT BINA MITRA VISITAMA</span>
+            <span className="text-base sm:text-lg md:text-xl font-extrabold tracking-[0.18em] text-[#C5A028] uppercase font-outfit">PT BINA MITRA VISITAMA</span>
           </div>
 
           {/* Headline */}
@@ -68,12 +68,21 @@ export default function Hero() {
               Konsultasi Layanan
               <ArrowRight size={18} />
             </a>
+
+            <a
+              href="https://docs.google.com/forms/d/e/1FAIpQLSdtyqvbVyaXM9xtb0DL-sRXKxb3sjRPHIfrhAjSGZ8kUMTQ-w/viewform?usp=header"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-8 py-4 bg-white/10 hover:bg-white/20 border border-white/20 text-white font-semibold rounded-full backdrop-blur-sm transition-all duration-300 transform hover:-translate-y-0.5"
+            >
+              Request Order
+            </a>
             
             <a
               href="#layanan"
-              className="w-full sm:w-auto inline-flex items-center justify-center px-8 py-4 border border-white/20 hover:border-[#C5A028]/50 text-white hover:text-[#C5A028] font-semibold rounded-full bg-white/5 backdrop-blur-sm transition-all duration-300"
+              className="w-full sm:w-auto inline-flex items-center justify-center px-8 py-4 text-white/80 hover:text-white font-semibold transition-all duration-300"
             >
-              Lihat Layanan Kami
+              Lihat Layanan &rarr;
             </a>
           </motion.div>
 
