@@ -168,18 +168,6 @@ export default function DidYouKnow() {
                   Konsultasi Gratis
                   <ArrowRight size={14} />
                 </motion.a>
-
-                <motion.a
-                  initial={{ opacity: 0, y: 10 }}
-                  animate={isInView ? { opacity: 1, y: 0 } : {}}
-                  transition={{ duration: 0.5, delay: 1.2 }}
-                  href="https://docs.google.com/forms/d/e/1FAIpQLSdtyqvbVyaXM9xtb0DL-sRXKxb3sjRPHIfrhAjSGZ8kUMTQ-w/viewform?usp=header"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex items-center justify-center gap-2 px-5 py-3 border border-white/20 hover:border-[#C5A028]/50 text-white/80 hover:text-white text-[10px] sm:text-xs font-bold tracking-wider uppercase rounded-full bg-white/5 backdrop-blur-sm transition-all duration-300 transform hover:-translate-y-0.5 text-center whitespace-nowrap"
-                >
-                  Request Order
-                </motion.a>
               </div>
             </div>
           </motion.div>
