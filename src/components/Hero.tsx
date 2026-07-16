@@ -68,7 +68,14 @@ export default function Hero() {
               Konsultasi Layanan
               <ArrowRight size={18} />
             </a>
-
+            <a
+              href="https://docs.google.com/forms/d/e/1FAIpQLSdtyqvbVyaXM9xtb0DL-sRXKxb3sjRPHIfrhAjSGZ8kUMTQ-w/viewform?usp=header"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-8 py-4 bg-white hover:bg-slate-100 text-navy-dark font-bold rounded-full shadow-lg shadow-white/5 transition-all duration-300 transform hover:-translate-y-0.5 border border-white"
+            >
+              Request Order
+            </a>
 
             <a
               href="#layanan"
