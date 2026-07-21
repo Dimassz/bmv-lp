@@ -15,6 +15,46 @@ export default function Footer() {
           <p className="text-xs md:text-sm text-slate-400 font-light leading-relaxed mt-2">
             <strong>PT Bina Mitra Visitama</strong> adalah perusahaan konsultan pendampingan sertifikasi dan implementasi sistem jaminan produk Halal BPJPH, keamanan pangan (HACCP), serta Sertifikat Laik Higiene Sanitasi (SLHS) tepercaya di Indonesia.
           </p>
+
+          {/* Social Media Buttons */}
+          <div className="flex items-center gap-2.5 mt-2">
+            <a
+              href="https://www.tiktok.com/@binamitravisitama"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="TikTok @binamitravisitama"
+              className="w-9 h-9 rounded-full bg-white/5 border border-white/10 hover:border-gold-primary hover:bg-gold-primary text-white flex items-center justify-center transition-all duration-300 shadow-sm"
+            >
+              <i className="fa-brands fa-tiktok text-sm"></i>
+            </a>
+            <a
+              href="https://www.instagram.com/binamitravisitama/"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Instagram @binamitravisitama"
+              className="w-9 h-9 rounded-full bg-white/5 border border-white/10 hover:border-gold-primary hover:bg-gold-primary text-white flex items-center justify-center transition-all duration-300 shadow-sm"
+            >
+              <i className="fa-brands fa-instagram text-sm"></i>
+            </a>
+            <a
+              href="https://www.facebook.com/people/Bina-Mitra-Visitama/61590629010426/"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Facebook Bina Mitra Visitama"
+              className="w-9 h-9 rounded-full bg-white/5 border border-white/10 hover:border-gold-primary hover:bg-gold-primary text-white flex items-center justify-center transition-all duration-300 shadow-sm"
+            >
+              <i className="fa-brands fa-facebook text-sm"></i>
+            </a>
+            <a
+              href="https://wa.me/6287748534671"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="WhatsApp"
+              className="w-9 h-9 rounded-full bg-white/5 border border-white/10 hover:border-gold-primary hover:bg-gold-primary text-white flex items-center justify-center transition-all duration-300 shadow-sm"
+            >
+              <i className="fa-brands fa-whatsapp text-sm"></i>
+            </a>
+          </div>
         </div>
 
         {/* Quick Links */}

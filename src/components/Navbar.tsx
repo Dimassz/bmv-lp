@@ -21,6 +21,7 @@ export default function Navbar() {
     { name: 'Tentang', href: '#tentang' },
     { name: 'Layanan', href: '#layanan' },
     { name: 'Sektor', href: '#sektor' },
+    { name: 'Unduhan', href: '#unduhan' },
     { name: 'Proses', href: '#proses' },
     { name: 'FAQ', href: '#faq' },
   ];
