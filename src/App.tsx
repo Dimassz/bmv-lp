@@ -1,5 +1,7 @@
 import { useEffect } from 'react';
+import { BrowserRouter, Routes, Route } from 'react-router-dom';
 import Lenis from 'lenis';
+
 import Navbar from './components/Navbar';
 import CustomCursor from './components/CustomCursor';
 import Hero from './components/Hero';
@@ -16,6 +18,30 @@ import FAQ from './components/FAQ';
 import CTA from './components/CTA';
 import Footer from './components/Footer';
 import FloatingWhatsApp from './components/FloatingWhatsApp';
+import NotFound from './pages/NotFound';
+
+function LandingPage() {
+  return (
+    <>
+      <Navbar />
+      <main className="w-full overflow-x-hidden">
+        <Hero />
+        <DidYouKnow />
+        <WhyChooseUs />
+        <Highlights />
+        <Partners />
+        <Sektors />
+        <Services />
+        <HowItWorks />
+        <DownloadableResources />
+        <DocumentationGallery />
+        <FAQ />
+        <CTA />
+      </main>
+      <Footer />
+    </>
+  );
+}
 
 export default function App() {
   useEffect(() => {
@@ -40,27 +66,16 @@ export default function App() {
   }, []);
 
   return (
-    <div className="min-h-screen bg-white text-slate-900 selection:bg-gold-light selection:text-gold-hover">
-      <CustomCursor />
-      <FloatingWhatsApp />
-      <Navbar />
-      <main className="w-full overflow-x-hidden">
-        <Hero />
+    <BrowserRouter>
+      <div className="min-h-screen bg-white text-slate-900 selection:bg-gold-light selection:text-gold-hover">
+        <CustomCursor />
+        <FloatingWhatsApp />
         
-        <DidYouKnow />
-
-        <WhyChooseUs />
-        <Highlights />
-        <Partners />
-        <Sektors />
-        <Services />
-        <HowItWorks />
-        <DownloadableResources />
-        <DocumentationGallery />
-        <FAQ />
-        <CTA />
-      </main>
-      <Footer />
-    </div>
+        <Routes>
+          <Route path="/" element={<LandingPage />} />
+          <Route path="*" element={<NotFound />} />
+        </Routes>
+      </div>
+    </BrowserRouter>
   );
 }
