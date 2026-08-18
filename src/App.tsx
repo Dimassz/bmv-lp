@@ -14,6 +14,7 @@ import Services from './components/Services';
 import HowItWorks from './components/HowItWorks';
 import DownloadableResources from './components/DownloadableResources';
 import DocumentationGallery from './components/DocumentationGallery';
+import Team from './components/Team';
 import FAQ from './components/FAQ';
 import CTA from './components/CTA';
 import Footer from './components/Footer';
@@ -35,6 +36,7 @@ function LandingPage() {
         <HowItWorks />
         <DownloadableResources />
         <DocumentationGallery />
+        <Team />
         <FAQ />
         <CTA />
       </main>
